@@ -1,3 +1,4 @@
+**[English](README.md)**
 # 多Agent协作协议（Multi-Agent Collaboration Protocol）
 
 > **LLM 是工人，不是协调者。大脑（决策逻辑）和骨架（流程控制）必须是代码。**
