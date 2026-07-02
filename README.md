@@ -1,3 +1,4 @@
+**[中文文档](README_CN.md)**
 # Multi-Agent Collaboration Protocol
 
 > **LLM is the worker, not the coordinator. The brain (decision logic) and skeleton (workflow control) must be code.**
