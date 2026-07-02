@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Multi-Agent Collaboration Record",
+  "description": "7-field data contract for multi-agent collaboration protocol",
+  "type": "object",
+  "required": ["id", "who", "time", "event", "what", "detail", "trace"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique task identifier (e.g., TASK_001, RPT_timestamp, VIOL_timestamp)"
+    },
+    "who": {
+      "type": "string",
+      "description": "Agent name (master_{task}_{nodeId}, verifier_{task}_{nodeId}, or manager_{task})"
+    },
+    "time": {
+      "type": "number",
+      "description": "Unix timestamp in seconds"
+    },
+    "event": {
+      "type": "string",
+      "enum": [
+        "task_started",
+        "task_pending",
+        "task_assigned",
+        "task_processing",
+        "task_completed",
+        "task_failed",
+        "task_blocked",
+        "task_retrying",
+        "task_merged",
+        "task_agent_lost",
+        "heartbeat",
+        "checkpoint",
+        "summary",
+        "decision",
+        "protocol_violation",
+        "info",
+        "error"
+      ],
+      "description": "Event type"
+    },
+    "what": {
+      "type": "string",
+      "description": "One-sentence description"
+    },
+    "detail": {
+      "type": "object",
+      "description": "Context data (structure varies by event type)"
+    },
+    "trace": {
+      "type": "object",
+      "required": ["parent_id", "session_id"],
+      "properties": {
+        "parent_id": {
+          "type": ["string", "null"],
+          "description": "Parent task ID or null"
+        },
+        "session_id": {
+          "type": "string",
+          "description": "Session identifier"
+        }
+      }
+    }
+  }
+}

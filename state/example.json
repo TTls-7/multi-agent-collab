@@ -1,0 +1,13 @@
+{
+  "task_space": "example_project",
+  "session_id": "sess_example_001",
+  "records": [],
+  "agent_status": {},
+  "phase": "init",
+  "next_action": "start_agents",
+  "audit_log": [],
+  "_meta": {
+    "version": "1.0",
+    "timestamp": "2024-01-01T00:00:00Z"
+  }
+}
